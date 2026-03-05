@@ -1,0 +1,16 @@
+spring:
+  application:
+    name: Practice
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/epicantr_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+  sql:
+    init:
+      mode: always
+  jpa:
+    defer-datasource-initialization: true
+    hibernate:
+      ddl-auto: none
